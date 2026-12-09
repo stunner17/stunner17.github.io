@@ -1,5 +1,10 @@
 # Newest first; the top `news_limit` items (see _config.yml) show by default.
 # `text` accepts Markdown links: [label](https://...).
+- date: Dec 2026
+  text: >-
+    Received a Professional Development Fund award from the Graduate Student Organization
+    (GSO) at Stony Brook University.
+
 - date: Nov 2026
   text: >-
     Released a [measurement-ceiling analysis](https://github.com/stunner17/single-cell-perturbation-ceiling)
