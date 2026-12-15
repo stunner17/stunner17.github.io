@@ -34,7 +34,7 @@
     and hands. Face tracking (eyes, nose, and mouth) steers an OpenMANIPULATOR-X
     on a Jetson Orin, with voice control and object finding through Amazon Nova.
     Every motion is checked against reach and safety limits, and fetching a named
-    object asks the user to confirm first. Honorable mention, Best Practical AI
+    object asks the user to confirm first. Honorable mention, Amazon Best Practical AI
     Innovation, HackPrinceton Fall 2026.
   tags: [robotics, computer vision, LLM agents]
   links:
