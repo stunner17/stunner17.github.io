@@ -2,6 +2,12 @@
 # `text` accepts Markdown links: [label](https://...).
 - date: Dec 2026
   text: >-
+    Accepted to the [Carnegie Mellon x NVIDIA x AWS Federated Learning Hackathon for Biomedical
+    Applications](https://guides.library.cmu.edu/hackathon), January 2027 in Pittsburgh:
+    privacy-preserving computation across biobanks with NVIDIA FLARE.
+
+- date: Dec 2026
+  text: >-
     Our team was a finalist in the **Bilt** and **Forward Deployed** tracks at
     NYU EEGHacks, held at Bilt HQ, for [Bilt Lease Assistant](https://github.com/f7him/bilt-different),
     a chat agent for subletting an apartment and selling furniture when moving.
