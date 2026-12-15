@@ -1,4 +1,18 @@
 # Newest first. `summary` accepts Markdown.
+- title: Bilt Lease Assistant
+  date: Dec 2026
+  summary: >-
+    A chat agent that helps renters sublet their apartment and sell their
+    furniture when they move, built on Bilt's production Member MCP. My part:
+    the MCP integration (OAuth with PKCE), choosing and prototyping the chat
+    stack, and the furniture marketplace end to end, including a Claude vision
+    step that groups a seller's photos into item suggestions, eight agent tools,
+    and signed-URL photo upload in the chat. Team finalist in the BILT and PERI
+    (forward deployed) tracks at EEGHacks, held at Bilt HQ.
+  tags: [LLM agents, MCP, full-stack]
+  links:
+    code: https://github.com/f7him/bilt-different
+
 - title: How much of a single-cell perturbation benchmark is signal?
   date: Nov 2026
   summary: >-
