@@ -232,7 +232,6 @@ h3 { margin: 0; }
 
 /* ================= About ================= */
 .about-grid { display: grid; }
-.about-text { max-width: 46rem; }
 .about-text p { margin: 0 0 1.1rem; font: 400 1.15rem/1.7 var(--serif); }
 .photo { display: block; width: 100%; max-width: 240px; aspect-ratio: 1; margin-bottom: 1.25rem; border-radius: 10px; object-fit: cover; }
 
