@@ -37,6 +37,9 @@ layout: default
       <p class="label reveal">About</p>
       <div class="about-grid">
         <div class="about-text reveal">
+          {%- if a.photo %}
+          <img class="photo" src="{{ a.photo | relative_url }}" alt="Photo of {{ a.name }}" width="240" height="240">
+          {%- endif %}
           <p>
             I am a PhD student in Biomedical Engineering at Stony Brook University,
             advised by Dr. Jun Wang in the Multiplex Biotechnology Laboratory. I develop machine
@@ -52,17 +55,6 @@ layout: default
             classification. I also build tools for LLM agents, including MCP servers.
           </p>
         </div>
-        <aside class="facts reveal" aria-label="At a glance">
-          {%- if a.photo %}
-          <img class="photo" src="{{ a.photo | relative_url }}" alt="Photo of {{ a.name }}" width="240" height="240">
-          {%- endif %}
-          <dl>
-            <div><dt>Lab</dt><dd>Multiplex Biotechnology Laboratory</dd></div>
-            <div><dt>Advisor</dt><dd>Dr. Jun Wang</dd></div>
-            <div><dt>Department</dt><dd>Biomedical Engineering, Stony Brook University</dd></div>
-            <div><dt>Teaching</dt><dd>BME 313 Bioinstrumentation, Fall 2026</dd></div>
-          </dl>
-        </aside>
       </div>
       <p class="interests reveal"><span>Research interests</span>{{ site.data.interests | join: " · " }}</p>
     </div>
