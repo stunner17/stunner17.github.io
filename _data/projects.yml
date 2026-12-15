@@ -7,8 +7,8 @@
     the MCP integration (OAuth with PKCE), choosing and prototyping the chat
     stack, and the furniture marketplace end to end, including a Claude vision
     step that groups a seller's photos into item suggestions, eight agent tools,
-    and signed-URL photo upload in the chat. Team finalist in the BILT and PERI
-    (forward deployed) tracks at EEGHacks, held at Bilt HQ.
+    and signed-URL photo upload in the chat. Team finalist in the Bilt and Forward
+    Deployed tracks at EEGHacks, held at Bilt HQ.
   tags: [LLM agents, MCP, full-stack]
   links:
     code: https://github.com/f7him/bilt-different
