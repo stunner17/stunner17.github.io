@@ -1,5 +1,5 @@
 # Newest first. `summary` accepts Markdown.
-- title: Bilt Lease Assistant
+- title: Bilt Lease Assistant — NYU EEG Hack
   date: Dec 2026
   summary: >-
     A chat agent that helps renters sublet their apartment and sell their
@@ -27,7 +27,7 @@
   links:
     code: https://github.com/stunner17/single-cell-perturbation-ceiling
 
-- title: aHandForMyAunt, a hands-free robot arm
+- title: aHandForMyAunt, a hands-free robot arm — HackPrinceton
   date: Nov 2026
   summary: >-
     A team-built assistive robot arm for people with limited use of their arms
